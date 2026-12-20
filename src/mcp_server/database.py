@@ -57,7 +57,7 @@ def get_all_task()->list[dict]:
         rows=cur.fetchall()
     finally:
         con.close()
-    return [dict(rows) for row in rows]
+    return [dict(row) for row in rows]
 
 
 def update_task_status_in_db(task_id:str,status:str)->dict:
@@ -97,8 +97,9 @@ if __name__=="__main__":
     #            "priority":"low",
     #            "status":"todo"})
 
-    print(update_task_status_in_db(
-        task_id="1",
-        status="done"
-    ))
-
+    # print(update_task_status_in_db(
+    #     task_id="1",
+    #     status="done"
+    # ))
+    
+    # print(get_all_task())
