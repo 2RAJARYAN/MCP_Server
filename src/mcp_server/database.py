@@ -102,4 +102,4 @@ if __name__=="__main__":
     #     status="done"
     # ))
     
-    # print(get_all_task())
+    print(get_all_task())
